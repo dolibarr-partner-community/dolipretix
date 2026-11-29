@@ -1,0 +1,80 @@
+# Copyright (C) 2026 Opendsi <contact@open-dsi.fr>
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+#
+# Generic
+#
+Module163149Name = Dolipretix
+Module163149Desc = Pretix integration for Dolibarr
+
+#
+# Admin
+#
+DolipretixSetup = Dolipretix Setup
+DolipretixAbout = About Dolipretix
+DolipretixApiConfig = API Configuration
+DolipretixEventsConfig = Events
+DolipretixPretixUrl = Pretix URL
+DolipretixPretixUrlHelp = URL of Pretix instance (e.g. https://pretix.eu)
+DolipretixPretixToken = API Token
+DolipretixPretixTokenHelp = Pretix API authentication token
+DolipretixPretixOrganizer = Organizer
+DolipretixPretixOrganizerHelp = Pretix organizer slug (e.g. acme)
+DolipretixNotifyEmail = Notification email
+DolipretixNotifyEmailHelp = Email address for CRON error notifications
+DolipretixTestConnection = Test connection
+DolipretixConnectionOk = Connection successful: %s
+DolipretixConnectionFailed = Connection failed: %s
+DolipretixApiNotConfigured = Pretix API connection is not configured
+
+#
+# Events
+#
+DolipretixEventName = Event
+DolipretixEventDate = Date
+DolipretixAssociatedTag = Associated tag
+DolipretixLastSync = Last synchronization
+DolipretixNoEvents = No event/tag association configured
+DolipretixEventSaved = Association saved
+DolipretixEventDeleted = Association deleted
+DolipretixProfile = Profile
+DolipretixAllProfiles = -- All profiles --
+DolipretixSelectTag = -- Select a tag --
+DolipretixSelectTagOptional = -- Optional tag --
+DolipretixNoTagSelected = Please select a tag
+
+#
+# Sync
+#
+DolipretixSync = Dolipretix Synchronization
+DolipretixSyncAll = Synchronize all
+DolipretixSyncEvent = Synchronize
+DolipretixSyncRunning = Synchronization in progress...
+DolipretixSyncDone = Synchronization complete
+DolipretixCreated = %s contact(s) created
+DolipretixUpdated = %s contact(s) updated
+DolipretixRemoved = %s tag(s) removed
+DolipretixErrors = %s error(s)
+DolipretixNoEmail = Order %s skipped (no email)
+DolipretixCronDesc = Automatic Pretix contact synchronization
+DolipretixErrorSqlLoad = Dolipretix: the module tables could not be created or updated, see the Dolibarr log
+DolipretixErrorNotifSubject = [Dolipretix] Synchronization error
+DolipretixErrorNotifBody = Dolipretix CRON synchronization encountered errors. Details:\n%s
+
+#
+# Permissions
+#
+DolipretixPermRead = Read Dolipretix data
+DolipretixPermSync = Run Dolipretix synchronization
